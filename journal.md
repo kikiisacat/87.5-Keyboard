@@ -3,7 +3,7 @@ title: "The 87.5% Keyboard"
 github: "https://github.com/kikiisacat/87.5-Keyboard"
 description: "A 85% Keyboard, except it has a number pad like a 90% one. The FN keys have been removed (Like a 60% keyboard)  to save space, and are replaced with holding FN + 1,2,3,4,5,6,7,8,9,0,-,= to get FN 1-12.\nI decided to build this keyboard, as it is compact for my workspace, looks cleaner than a 90% keyboard, and has all keys I need and all keys I don't need removed or remapped."
 created_at: "2026-10-20"
-total_time: "17h 24m"
+total_time: "24h 24m"
 ---
 
 # October 20, 2026: Planning and Parts Finding
@@ -108,3 +108,26 @@ I discovered shipping from the previous switch supplier was 24 dollars and more 
 ![](https://fabricate.hackclub-assets.com/285e3c7da391a9a97f4294777617e6e308af9db3005ebc66b19dc5da1862ca53/image-png/image.png)
 
 **Total time spent: 12m**
+
+# December 11, 2026: The Build Process
+<!-- fabricate:entry 5976 -->
+
+I started out the build by searching for the resistors, capacitors, diodes, and other parts in my Mouser order. I prepared all the parts, and this time I applied what I learned from the macropad and did some thinking ahead before soldering the parts in order. I used 60/40 solder and discovered that setting the iron to 340 degrees allowed the diodes to be soldered in a lot easier and faster than at 320 degrees during the macropad.
+
+I started by hand soldering the SMD parts like the LEDs, capacitors, and resistors. I then installed 78 diodes and made sure to match their black stripe to the square pad, and when the solder set I trimmed the protruding diode legs. However, I discovered I managed to install a LED the wrong way, because the cut corner faced the wrong direction. Because of this, I had to desolder it with only a soldering iron which was pretty difficult and it also resulted in a GND pad being lifted up. I had to use a multimeter to confirm that the damaged pad was truely broken, and then I was forced to use an insulated wire to connect the GND contact of the broken pad LED to the gnd of the working one.
+
+![](https://fabricate.hackclub-assets.com/b5b1d997e1c461bd8ad3796ab836c8e035e7dbe9070cc3921815289ec550d3dd/image-jpeg/IMG_5012.jpeg)
+
+Afterwards, I realized that I ordered a Pico with Headers, and if I soldered the Pico before the switches, the two switches under the Pico could not connect properly, and if I soldered the switches before the pico the switchplate would block the pico's headers which wouldn't allow them to be soldered. The only solution I could think of is to solder the headers in first, then switches, and then the Pico onto the headers, but to do that I needed to get rid of the current Pico's headers first. I tried to desolder the Pico H's 40 GPIO pins, which caused me to destroy 11 pads during the process including 8 GPIO connections. I decided to get rid of destroyed Pico instead of fixing and and picked up a no-header one. This allowed me to install the headers first, then switches and switch plate, and then solder the pico onto the headers last. I then 3D printed the case and custom keycaps. The keycaps lettering was really small and printing with a 0.2mm nozzle took too long, so I decided to make all the common keys blank with 0.4 and the macro keys the only ones with lettering, as well as the arrows and special keys like "Backspace" and "Enter". The 0.4mm nozzle keycaps were too tight so I had to expand the holes with a + shaped screwdriver. Lastly, I installed the rotary encoder.
+
+![](https://fabricate.hackclub-assets.com/746b67d1eceda3a5ce9953c5b4c538633c13265749502a586864c108ecee49f1/image-jpeg/IMG_5043.jpeg)
+
+Afterwards, I installed the firmware and tested everything. For some reason an entire column was not registering, and when I realized they shared GP12, I had to go back and resolder it, which allowed it to work.
+
+![](https://fabricate.hackclub-assets.com/bffdb1cbc305a3cb6c39080d8d442a56bbf48614f174dd2b5281439969a8b4f4/image-jpeg/IMG_5044.jpeg)
+
+In the end, all switches, the rotary encoder and its button, and all three RGB indicators worked.
+
+I learned that just because everything fits in CAD doesn't mean that it will work in real life, since placements in real life depend on soldering iron and other tools' reach, and that desoldering a lot of through hole connectors such as the RP pico headers takes ten times longer than assembling them in the first place, and can be easy to rip pads. I also discovered that multimeters are more useful than I thought for finding PCB problems and a single bad solder joint can disable a whole feature. Next time, I'm making sure to have an assembly plan so all parts are possible to put together.
+
+**Total time spent: 7h**
