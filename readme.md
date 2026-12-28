@@ -32,7 +32,7 @@ I decided to make the spacebar myself because the custom length keycaps looked w
 
 # Finished Build
 
-Photos of the completed build
+Photos of the completed build, most of the keycaps were printed with one single filament color to keep things simpler.
 
 <img width="4032" height="3024" alt="IMG_5045 1" src="https://github.com/user-attachments/assets/d656ff41-79b0-48c0-b9e5-56d193e7bce8" />
 
