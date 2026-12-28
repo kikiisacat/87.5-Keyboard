@@ -29,3 +29,11 @@ I decided to make the spacebar myself because the custom length keycaps looked w
 <img width="1357" height="914" alt="image" src="https://github.com/user-attachments/assets/ee38c220-7271-4735-8255-0e2b419d6596" />
 
 <img width="1033" height="674" alt="image" src="https://github.com/user-attachments/assets/67089f3c-4c5e-46f3-8f01-583eeeb63e29" />
+
+# Finished Build
+
+Photos of the completed build
+
+<img width="4032" height="3024" alt="IMG_5045 1" src="https://github.com/user-attachments/assets/d656ff41-79b0-48c0-b9e5-56d193e7bce8" />
+
+<img width="3024" height="4032" alt="IMG_5044 1" src="https://github.com/user-attachments/assets/cb7ee137-fc6e-40a7-a211-3af3d14566d8" />
